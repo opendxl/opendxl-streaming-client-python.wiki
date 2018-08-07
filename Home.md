@@ -1,7 +1,7 @@
 # OpenDXL Streaming Python Client Library
 
 See the navigation bar on the right for an overview of the OpenDXL Streaming
-Consumer Python Client Library and examples.
+Python Client Library and examples.
 
 ## Overview
 
